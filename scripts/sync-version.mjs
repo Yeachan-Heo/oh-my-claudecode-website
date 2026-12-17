@@ -305,7 +305,7 @@ function syncLiveVersionClaims(content) {
     );
 }
 
-for (const file of ['index.html', 'docs/index.html']) {
+for (const file of ['index.html', 'uk/index.html', 'docs/index.html']) {
   const filePath = join(ROOT, file);
   if (!existsSync(filePath)) continue;
 
