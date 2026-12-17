@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="oh-my-claudecode — зброя, а не інструмент. Плагін мультиагентної оркестрації для Claude Code: спеціалізовані агенти, скіли та повністю автономне виконання.">
+  <meta name="description" content="oh-my-claudecode — зброя, а не інструмент. Плагін мультиагентної оркестрації для Claude Code: спеціалізовані агенти та скіли.">
   <meta name="keywords" content="Claude Code, AI agents, multi-agent, orchestration, automation, CLI, developer tools">
   <meta name="author" content="oh-my-claudecode">
 
@@ -2258,7 +2258,7 @@
       <span class="whats-new-badge__version" data-stat="version">v5.10.0</span>
     </div>
     <h2 id="whats-new-title" class="section__title">Що нового у версії <span data-stat="version-bare">5.10.0</span></h2>
-    <p class="section__subtitle">Два нові опційні скіли shipyard, віддалені шлюзи схвалення з контрольними точками робочого простору та відкатом для <code>graph</code>, прискорення HUD і кешу у Windows, а також виправлення протоколу хуків.</p>
+    <p class="section__subtitle">Два нові опційні скіли shipyard, віддалені гейти схвалення з контрольними точками робочого простору та відкатом для <code>graph</code>, прискорення HUD і кешу у Windows, а також виправлення протоколу хуків.</p>
   </div>
 
   <div class="whats-new-layout" data-reveal="fade-up" data-reveal-delay="100">
@@ -2268,8 +2268,8 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
         </div>
         <div>
-          <h3 class="whats-new-card__title">Віддалені шлюзи схвалення для <code>graph</code></h3>
-          <p class="whats-new-card__desc">Воркфлоу <code>graph</code> отримав віддалені шлюзи схвалення, контрольні точки робочого простору та відкат: підготовлену зміну можна призупинити до схвалення й повернути робочий простір до останнього справного стану.</p>
+          <h3 class="whats-new-card__title">Віддалені гейти схвалення для <code>graph</code></h3>
+          <p class="whats-new-card__desc">Воркфлоу <code>graph</code> отримав віддалені гейти схвалення, контрольні точки робочого простору та відкат: підготовлену зміну можна призупинити до схвалення й повернути робочий простір до перевіреного справного стану.</p>
         </div>
       </article>
 
@@ -2289,7 +2289,7 @@
         </div>
         <div>
           <h3 class="whats-new-card__title">Новий скіл: <code>ask-navigator</code></h3>
-          <p class="whats-new-card__desc">Навігатор shipyard для туманних задач: бере нечітку мету й веде її до конкретного наступного кроку. Вмикається за бажанням.</p>
+          <p class="whats-new-card__desc">Навігатор shipyard для туманних завдань: бере нечітку мету й веде її до конкретного наступного кроку. Вмикається за бажанням.</p>
         </div>
       </article>
 
@@ -2319,7 +2319,7 @@
         </div>
         <div>
           <h3 class="whats-new-card__title">Заповненість кешу у Windows</h3>
-          <p class="whats-new-card__desc">Перевірки ідентичності для заповненості кешу у Windows тепер виконуються пакетно, а тіки заповненості зберігають повну точність: менше зайвих перевірок без жодних втрат.</p>
+          <p class="whats-new-card__desc">Перевірки ідентичності для заповненості кешу у Windows тепер виконуються пакетно, а тіки заповненості зберігають точність: зайвих перевірок менше, а точність не падає.</p>
         </div>
       </article>
     </div>
@@ -2403,7 +2403,7 @@
         </svg>
         <h3>Воркер Codex CLI</h3>
       </div>
-      <p class="ai-feature-card__desc">Запускає справжній CLI-процес <code>codex</code> у панелі tmux. Глибокий аналіз коду, перевірка архітектури та аудит безпеки.</p>
+      <p class="ai-feature-card__desc">Запускає справжній CLI-процес <code>codex</code> у панелі tmux. Глибокий аналіз коду, перевірка архітектури та рев’ю безпеки.</p>
       <ul class="ai-feature-card__list">
         <li>Рев’ю архітектури</li>
         <li>Аналіз безпеки</li>
@@ -2418,10 +2418,10 @@
         </svg>
         <h3>Claude оркеструє</h3>
       </div>
-      <p class="ai-feature-card__desc">Claude розбиває задачі на частини, розподіляє роботу між паралельними лініями воркерів через скіл <code>team</code> (<code>omc team</code> — для застарілих запусків через tmux/CLI) і зводить результати докупи — без жодних MCP-серверів.</p>
+      <p class="ai-feature-card__desc">Claude розбиває завдання на частини, розподіляє роботу між паралельними лініями воркерів через скіл <code>team</code> (<code>omc team</code> — для застарілих запусків через tmux/CLI) і зводить результати докупи — без жодних MCP-серверів.</p>
       <ul class="ai-feature-card__list">
         <li>Запуск воркерів на вимогу</li>
-        <li>Надійні запасні варіанти</li>
+        <li>М’яке перемикання на запасний варіант</li>
         <li>Зведення результатів</li>
       </ul>
     </article>
@@ -2534,7 +2534,7 @@
             <svg width="32" height="32"><use href="#icon-repeat"></use></svg>
           </div>
           <h3 class="feature-card-new__title">Ralph</h3>
-          <p class="feature-card-new__description">Самореферентний цикл до повного завершення з перевіркою від architect. Брила котиться без упину.</p>
+          <p class="feature-card-new__description">Самореферентний цикл до повного завершення з перевіркою агентом architect. Брила котиться без упину.</p>
         </div>
       </article>
 
@@ -2544,7 +2544,7 @@
             <svg width="32" height="32"><use href="#icon-layers"></use></svg>
           </div>
           <h3 class="feature-card-new__title">Execute</h3>
-          <p class="feature-card-new__description">Доводить схвалену задачу до робочого, перевіреного коду, а паралельними лініями воркерів керує <code>team</code>.</p>
+          <p class="feature-card-new__description">Доводить схвалене завдання до робочого, перевіреного коду, а паралельними лініями воркерів керує <code>team</code>.</p>
         </div>
       </article>
 
@@ -2565,7 +2565,7 @@
             <svg width="32" height="32"><use href="#icon-users"></use></svg>
           </div>
           <h3 class="feature-card-new__title">Team</h3>
-          <p class="feature-card-new__description">N скоординованих агентів зі спільним списком задач на нативних командах Claude Code. Обмін повідомленнями й координація задач у реальному часі.</p>
+          <p class="feature-card-new__description">N скоординованих агентів зі спільним списком завдань на основі вбудованих команд агентів (agent teams) Claude Code. Обмін повідомленнями й координація завдань у реальному часі.</p>
         </div>
       </article>
 
@@ -2644,7 +2644,7 @@
   <section class="section keywords-section" aria-labelledby="keywords-title">
     <div class="section__header" data-reveal="fade-up">
       <h2 id="keywords-title" class="section__title">Скіли та воркфлоу</h2>
-      <p class="section__subtitle">Чотири ключові слова спрацьовують автоматично. Усе інше викликається явно &mdash; зокрема, <code>team</code> не має тригера, а стару активацію <code>plan the &hellip;</code> прибрано.</p>
+      <p class="section__subtitle">Чотири ключові слова спрацьовують автоматично. Усе інше викликається явно &mdash; зокрема, <code>team</code> не має ключового слова, а стару активацію <code>plan the &hellip;</code> прибрано.</p>
     </div>
 
     <div class="keywords-table-wrapper" data-reveal="fade-up" data-reveal-delay="100">
@@ -2658,67 +2658,67 @@
         </thead>
         <tbody>
           <tr>
-            <td><code>autopilot</code> <span class="deprecated-badge" style="background:rgba(16,163,127,.18);color:#10a37f">тригер</span></td>
+            <td><code>autopilot</code> <span class="deprecated-badge" style="background:rgba(16,163,127,.18);color:#10a37f">за ключовим словом</span></td>
             <td>Повністю автономне виконання</td>
             <td>"autopilot: створи todo-застосунок"</td>
           </tr>
           <tr>
-            <td><code>ralph</code> <span class="deprecated-badge" style="background:rgba(16,163,127,.18);color:#10a37f">тригер</span></td>
+            <td><code>ralph</code> <span class="deprecated-badge" style="background:rgba(16,163,127,.18);color:#10a37f">за ключовим словом</span></td>
             <td>Режим наполегливості до завершення</td>
             <td>"ralph: перепиши систему автентифікації"</td>
           </tr>
           <tr>
-            <td><code>/oh-my-claudecode:ultragoal</code> <span class="deprecated-badge">явний</span></td>
+            <td><code>/oh-my-claudecode:ultragoal</code> <span class="deprecated-badge">явно</span></td>
             <td>Стійкий реєстр цілей, що працює до завершення</td>
             <td>"ultragoal: випусти переписаний білінг"</td>
           </tr>
           <tr>
-            <td><code>/oh-my-claudecode:execute</code> <span class="deprecated-badge">явний</span></td>
+            <td><code>/oh-my-claudecode:execute</code> <span class="deprecated-badge">явно</span></td>
             <td>Максимальний паралелізм між лініями воркерів</td>
             <td>"execute: виправ усі помилки типів"</td>
           </tr>
           <tr>
-            <td><code>/oh-my-claudecode:autoresearch</code> <span class="deprecated-badge">явний</span></td>
+            <td><code>/oh-my-claudecode:autoresearch</code> <span class="deprecated-badge">явно</span></td>
             <td>Цільове дослідження, що завершується вердиктом</td>
             <td>"autoresearch: яка черга витримає наше навантаження"</td>
           </tr>
           <tr>
-            <td><code>/oh-my-claudecode:graph</code> <span class="deprecated-badge">явний</span></td>
-            <td>Віддалені шлюзи схвалення з контрольними точками робочого простору та відкатом</td>
+            <td><code>/oh-my-claudecode:graph</code> <span class="deprecated-badge">явно</span></td>
+            <td>Віддалені гейти схвалення з контрольними точками робочого простору та відкатом</td>
             <td>"graph: підготуй міграцію"</td>
           </tr>
           <tr>
-            <td><code>/oh-my-claudecode:omc-plan</code> <span class="deprecated-badge">явний</span></td>
+            <td><code>/oh-my-claudecode:omc-plan</code> <span class="deprecated-badge">явно</span></td>
             <td>Режим планування через інтерв’ю</td>
             <td>"/oh-my-claudecode:omc-plan новий API"</td>
           </tr>
           <tr>
-            <td><code>ralplan</code> <span class="deprecated-badge" style="background:rgba(16,163,127,.18);color:#10a37f">тригер</span></td>
+            <td><code>ralplan</code> <span class="deprecated-badge" style="background:rgba(16,163,127,.18);color:#10a37f">за ключовим словом</span></td>
             <td>Ітеративний консенсус під час планування</td>
             <td>"ralplan цю фічу"</td>
           </tr>
           <tr>
-            <td><code>deep-interview</code> <span class="deprecated-badge" style="background:rgba(16,163,127,.18);color:#10a37f">тригер</span></td>
+            <td><code>deep-interview</code> <span class="deprecated-badge" style="background:rgba(16,163,127,.18);color:#10a37f">за ключовим словом</span></td>
             <td>Сократівське уточнення вимог</td>
             <td>"/deep-interview 'розмита ідея'"</td>
           </tr>
           <tr>
-            <td><code>/oh-my-claudecode:team</code> <span class="deprecated-badge">явний</span></td>
-            <td>Скоординовані нативні команди (замінює swarm/ultrapilot)</td>
+            <td><code>/oh-my-claudecode:team</code> <span class="deprecated-badge">явно</span></td>
+            <td>Скоординовані нативні команди агентів (заміна swarm/ultrapilot)</td>
             <td>"team 5:executor виправ усі помилки"</td>
           </tr>
           <tr class="deprecated-row">
-            <td><code>swarm</code> <span class="deprecated-badge">Застаріле</span></td>
-            <td>Використовуйте <code>team</code></td>
+            <td><code>swarm</code> <span class="deprecated-badge">застаріло</span></td>
+            <td>Використовуйте натомість <code>team</code></td>
             <td>"team 5:executor виправ усі помилки"</td>
           </tr>
           <tr class="deprecated-row">
-            <td><code>ulw</code> / <code>ultrawork</code> <span class="deprecated-badge">Вилучено</span></td>
+            <td><code>ulw</code> / <code>ultrawork</code> <span class="deprecated-badge">вилучено</span></td>
             <td>Режим вилучено; паралельні лінії тепер обробляє <code>execute</code></td>
             <td>"execute: виправ усі помилки типів"</td>
           </tr>
           <tr class="deprecated-row">
-            <td><code>ultrapilot</code> <span class="deprecated-badge">Вилучено</span></td>
+            <td><code>ultrapilot</code> <span class="deprecated-badge">вилучено</span></td>
             <td>Перенаправляє на <code>execute</code></td>
             <td>"execute: заверши рефакторинг"</td>
           </tr>
@@ -2731,7 +2731,7 @@
   <section id="agents" class="section agents-section" aria-labelledby="agents-title">
     <div class="section__header" data-reveal="fade-up">
       <h2 id="agents-title" class="section__title">Спеціалізовані агенти: <span data-stat="agents">19</span></h2>
-      <p class="section__subtitle">Уніфіковані агенти, згруповані за напрямами. Параметр model дозволяє підібрати модель під складність задачі.</p>
+      <p class="section__subtitle">Уніфіковані агенти, згруповані за напрямами. Параметр model дозволяє підібрати модель під складність завдання.</p>
     </div>
 
     <div class="tiers-grid" data-reveal="stagger">
@@ -2750,7 +2750,7 @@
           <span class="agent-tag">executor</span>
           <span class="agent-tag">code-simplifier</span>
         </div>
-        <p class="tier-card__desc">Основний процес: від дослідження до перевірки</p>
+        <p class="tier-card__desc">Основний воркфлоу: від дослідження до перевірки</p>
       </article>
 
       <article class="tier-card tier-card--premium tier-card--review" data-reveal="fade-up" data-reveal-delay="100">
@@ -2784,7 +2784,7 @@
           <span class="agent-tag">git-master</span>
           <span class="agent-tag">tracer</span>
         </div>
-        <p class="tier-card__desc">Глибока експертиза для спеціалізованих задач</p>
+        <p class="tier-card__desc">Глибокі знання для спеціалізованих завдань</p>
       </article>
 
     </div>
@@ -2798,7 +2798,7 @@
   <section class="section zero-curve-section" aria-labelledby="zero-curve-title">
     <div class="section__header" data-reveal="fade-up">
       <h2 id="zero-curve-title" class="section__title">Нульовий поріг входу</h2>
-      <p class="section__subtitle">Без документації. Без команд, які треба запам’ятовувати. Просто скажіть, чого хочете.</p>
+      <p class="section__subtitle">Документацію читати не треба. Без команд, які треба запам’ятовувати. Просто скажіть, чого хочете.</p>
     </div>
 
     <div class="docs-grid" data-reveal="stagger">
@@ -2815,7 +2815,7 @@
           <svg width="24" height="24"><use href="#icon-compass"></use></svg>
         </div>
         <h3 class="doc-card__title">Розумне розпізнавання</h3>
-        <p class="doc-card__description">Скажіть «fast» — і вмикається паралелізм. Скажіть «don’t stop» — і робота не зупиниться. Кожен намір веде до потрібного режиму.</p>
+        <p class="doc-card__description">Скажіть «fast», і вмикається паралелізм. Скажіть «don’t stop», і робота не зупиниться. Кожен намір веде до потрібного режиму.</p>
       </div>
 
       <div class="doc-card premium-card" data-tilt data-reveal="fade-up" data-reveal-delay="200">
