@@ -1,11 +1,11 @@
 {
-  "version": "5.29.1",
+  "version": "5.29.0",
   "agents": 19,
   "skills": 112,
   "commands": 22,
   "mcpTools": 50,
   "downloads": 43810,
-  "stars": 41418,
-  "forks": 3685,
-  "lastUpdated": "2026-12-24T15:12:19.304Z"
+  "stars": 41419,
+  "forks": 3686,
+  "lastUpdated": "2026-12-24T19:47:30.827Z"
 }
