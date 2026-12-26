@@ -1,5 +1,5 @@
 {
-  "version": "5.29.0",
+  "version": "5.29.2",
   "agents": 19,
   "skills": 194,
   "commands": 22,
@@ -7,5 +7,5 @@
   "downloads": 44143,
   "stars": 41437,
   "forks": 3683,
-  "lastUpdated": "2026-12-26T12:31:53.369Z"
+  "lastUpdated": "2026-12-26T13:52:13.807Z"
 }
