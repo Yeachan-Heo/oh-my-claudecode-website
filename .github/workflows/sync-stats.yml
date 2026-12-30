@@ -42,7 +42,7 @@ jobs:
       - name: Check for changes
         id: check
         run: |
-          git add data/stats.json index.html
+          git add data/stats.json index.html uk/index.html
           if git diff --cached --quiet; then
             echo "changed=false" >> $GITHUB_OUTPUT
           else

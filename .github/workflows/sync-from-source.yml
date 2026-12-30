@@ -44,7 +44,7 @@ jobs:
         id: check
         run: |
           # Stage website paths only; the source checkout stays untracked.
-          git add data/ index.html
+          git add data/ index.html uk/index.html
           if git diff --cached --quiet; then
             echo "changed=false" >> $GITHUB_OUTPUT
             echo "No changes to commit"

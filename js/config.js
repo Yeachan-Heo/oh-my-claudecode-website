@@ -22,7 +22,8 @@ export const API_ENDPOINTS = {
 
   /** Local data files */
   local: {
-    stats: './data/stats.json',
+    // Resolved against this module, not the page, so /uk/ finds it too.
+    stats: new URL('../data/stats.json', import.meta.url).href,
   },
 };
 
